@@ -1,13 +1,13 @@
 /* EMBED FONTS */
 @font-face {
 	font-family: 'UniversLT47CondensedLtRegular';
-	src: url('fonts/Univers_LT_47_Condensed_Light_0.eot');
-	src: local('Univers LT 47 CondensedLt'), local('UniversLT-CondensedLight'), url('fonts/Univers_LT_47_Condensed_Light_0.ttf') format('truetype');
+	src: url('fonts/Univers_LT_47_Condensed_Light_0/index.eot');
+	src: local('Univers LT 47 CondensedLt'), local('UniversLT-CondensedLight'), url('fonts/Univers_LT_47_Condensed_Light_0/index.ttf') format('truetype');
 }
 @font-face {
 	font-family: 'MyriadProRegular';
-	src: url('fonts/MyriadPro-Regular.eot');
-	src: local('Myriad Pro'), local('MyriadPro-Regular'), url('fonts/MyriadPro-Regular.otf') format('opentype');
+	src: url('fonts/MyriadPro-Regular/index.eot');
+	src: local('Myriad Pro'), local('MyriadPro-Regular'), url('fonts/MyriadPro-Regular/index.otf') format('opentype');
 }
 /* END EMBED FONTS */
 /* HTML ELEMENTS */
