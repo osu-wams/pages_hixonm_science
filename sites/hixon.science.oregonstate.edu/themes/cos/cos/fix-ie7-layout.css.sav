@@ -1,0 +1,17 @@
+#content-both, #content-left, #content-right {
+  padding-bottom: 0px;
+  margin-bottom: 0px;
+  height: 100em;
+  overflow: auto;
+  z-index: 100;
+}
+#header div {
+  z-index: 100 
+}
+#osu-top-hat {
+  z-index: 101;
+}
+#block-views-slideshow-block_1 {
+  margin-left: -6px;
+  z-index: 99;
+}
